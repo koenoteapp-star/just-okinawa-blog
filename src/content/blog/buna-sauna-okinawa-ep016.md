@@ -10,7 +10,7 @@ draft: false
 imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/shorts/RBF1q_L4eIM"
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---

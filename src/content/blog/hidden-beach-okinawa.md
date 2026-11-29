@@ -5,7 +5,7 @@ pubDate: 2026-09-24
 episodeId: "OKI-001"
 heroImage: ../../assets/oki001_hero.jpg
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/Okinawa/d4449-ttd?pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
@@ -72,6 +72,6 @@ Some things are worth finding. This is one of them.
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa). The footage of the buffalo walking through the sea is the kind of thing you have to see to believe.
 
-**Book Okinawa accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
+**Book Okinawa accommodation:** [Booking.com Okinawa](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 **Browse Okinawa experiences:** [Viator Okinawa](https://www.viator.com/Okinawa/d4449-ttd?pid=P00321249)

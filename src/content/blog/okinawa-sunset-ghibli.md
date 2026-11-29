@@ -5,7 +5,7 @@ pubDate: 2026-09-25
 episodeId: "OKI-002"
 heroImage: ../../assets/oki002_hero.jpg
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
@@ -80,7 +80,7 @@ If you want to catch sunsets like this every evening, the west coast of Okinawa'
 
 We'll be posting location-specific recommendations as we go. For now, search for accommodation in the Yomitan or Onna area on the west coast — that's the stretch where the sunsets are consistently best.
 
-**Book Okinawa accommodations:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
+**Book Okinawa accommodations:** [Booking.com Okinawa](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 ---
 

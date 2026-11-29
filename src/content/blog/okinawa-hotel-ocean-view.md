@@ -5,7 +5,7 @@ pubDate: 2026-09-25
 episodeId: "OKI-004"
 heroImage: ../../assets/oki004_hero.jpg
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
@@ -73,7 +73,7 @@ We're not listing this specific property here — partly because places like thi
 
 What we can say: Ishigaki Island has a handful of hotels that get the ocean view right — not the massive resort chains, but the smaller properties where the view is the whole point. Search for boutique hotels and guesthouses on Ishigaki rather than the large resorts. The properties you want aren't the ones that show up first in the search results.
 
-**Search Okinawa accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
+**Search Okinawa accommodation:** [Booking.com Okinawa](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 ---
 

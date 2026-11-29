@@ -11,7 +11,7 @@ imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/channel/UCGDW64P5gR-PsvX6pxv_7dg"
 
 affiliateLinks:
-  booking: "https://www.booking.com/city/jp/ishigaki.html"
+  booking: "https://www.jdoqocy.com/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fcity%2Fjp%2Fishigaki.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---

@@ -10,7 +10,7 @@ draft: false
 imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/shorts/tdmRuHFKmyw"
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
@@ -64,7 +64,7 @@ Zamami Island is reached by ferry from Tomari Port (泊港) in Naha.
 
 Day trips are possible, but staying overnight changes the experience entirely. The island after the last ferry leaves is a different place.
 
-**Book Zamami accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
+**Book Zamami accommodation:** [Booking.com Okinawa](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 **Kerama Islands experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 

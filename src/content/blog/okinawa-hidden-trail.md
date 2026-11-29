@@ -5,7 +5,7 @@ pubDate: 2026-09-25
 episodeId: "OKI-003"
 heroImage: ../../assets/oki003_hero.jpg
 affiliateLinks:
-  booking: "https://www.booking.com/region/jp/okinawa.html"
+  booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
@@ -86,7 +86,7 @@ Drop a 📍 in the comments on our [YouTube video](https://www.youtube.com/@Just
 
 If you're basing yourself on Ishigaki Island to explore places like this, there are small guesthouses and locally-run hotels worth considering. Nothing fancy — but you wake up on an island that most visitors only pass through.
 
-**Search Ishigaki accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
+**Search Ishigaki accommodation:** [Booking.com Okinawa](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 ---
 
