@@ -5,6 +5,6 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://just-okinawa-blog.vercel.app',
+	site: 'https://justokinawa.com',
 	integrations: [mdx()],
 });
