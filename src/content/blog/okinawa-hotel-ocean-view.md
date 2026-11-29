@@ -6,7 +6,7 @@ episodeId: "OKI-004"
 heroImage: ../../assets/oki004_hero.jpg
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 
@@ -86,7 +86,7 @@ If you're basing yourself on Ishigaki and you're not there just to swim, there's
 - **Local food** — Ishigaki beef, fresh seafood, and local restaurants that don't appear on any English-language review site
 - **Island hopping** — Taketomi, Kohama, and Iriomote are all a short ferry ride away
 
-**Browse Okinawa experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1)
+**Browse Okinawa experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
 ---
 

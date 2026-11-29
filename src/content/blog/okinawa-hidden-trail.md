@@ -6,7 +6,7 @@ episodeId: "OKI-003"
 heroImage: ../../assets/oki003_hero.jpg
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 
@@ -104,4 +104,4 @@ That's the whole policy.
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa) — we post new videos every week.
 
-Browse Okinawa tours and experiences: [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1)
+Browse Okinawa tours and experiences: [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)

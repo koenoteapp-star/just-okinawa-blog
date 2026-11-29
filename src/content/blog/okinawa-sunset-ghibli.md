@@ -6,7 +6,7 @@ episodeId: "OKI-002"
 heroImage: ../../assets/oki002_hero.jpg
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 
@@ -92,7 +92,7 @@ If you want a guided experience at golden hour, there are a few options worth co
 - **Sunset boat tours** — get offshore for the full panoramic view
 - **Beach BBQ** — local operators run evening grills right on the sand
 
-**Browse Okinawa sunset tours:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1)
+**Browse Okinawa sunset tours:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
 ---
 

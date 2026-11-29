@@ -11,7 +11,7 @@ imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/shorts/sSbKSGb2P4I"
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 

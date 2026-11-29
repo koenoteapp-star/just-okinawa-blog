@@ -6,7 +6,7 @@ episodeId: "OKI-005"
 heroImage: ../../assets/oki005_hero.jpg
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 
@@ -79,7 +79,7 @@ A few things that help:
 
 ![Most people never find places like this](../../assets/oki005_scene_30s.jpg)
 
-**Browse Okinawa island experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1)
+**Browse Okinawa island experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
 **Search Ishigaki & Iriomote accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
 

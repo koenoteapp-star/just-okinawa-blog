@@ -11,7 +11,7 @@ imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/shorts/tdmRuHFKmyw"
 affiliateLinks:
   booking: "https://www.booking.com/region/jp/okinawa.html"
-  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1"
+  viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
   youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
 ---
 
@@ -66,7 +66,7 @@ Day trips are possible, but staying overnight changes the experience entirely. T
 
 **Book Zamami accommodation:** [Booking.com Okinawa](https://www.booking.com/region/jp/okinawa.html)
 
-**Kerama Islands experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1)
+**Kerama Islands experiences:** [Viator Okinawa](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
 ---
 
