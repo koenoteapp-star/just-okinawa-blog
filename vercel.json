@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "just-okinawa-blog.vercel.app"
+        }
+      ],
+      "destination": "https://justokinawa.com/$1",
+      "permanent": true
+    }
+  ]
+}
