@@ -42,6 +42,8 @@ Ishigaki Island is not walkable from the city. To explore properly, you need whe
 
 Rental cars book out fast in summer. Reserve before you arrive.
 
+👉 [Compare rental car prices at Ishigaki Airport](https://www.discovercars.com/japan/ishigaki/isg?a_aid=justokinawa)
+
 ---
 
 ## The Best Beaches in Ishigaki
@@ -95,6 +97,8 @@ On the western cliff edge of Ishigaki, Uganzaki Lighthouse sits above a coastlin
 The mangrove forests around Miyara River are one of the more unexpected things about Ishigaki. Guided kayak tours take you through narrow channels into a landscape that feels completely separate from the beaches and sea.
 
 👉 [Browse Ishigaki outdoor tours](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
+👉 [Find Ishigaki tours on GetYourGuide](https://www.getyourguide.com/ishigaki-l32195/?partner_id=FXRZPGO&utm_medium=online_publisher)
 
 ---
 

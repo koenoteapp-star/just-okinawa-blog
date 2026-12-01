@@ -96,6 +96,8 @@ If you want a guided experience — snorkel tours, boat trips to outer reefs, or
 
 👉 [Browse Kerama Islands tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
+👉 [Find Kerama snorkelling and diving tours on GetYourGuide](https://www.getyourguide.com/s/?q=Kerama+Islands&partner_id=FXRZPGO&utm_medium=online_publisher)
+
 Guided tours are worth it if you want to reach the outer reefs or if you're not a confident swimmer. The boats are small and the guides know where the turtles are.
 
 ---

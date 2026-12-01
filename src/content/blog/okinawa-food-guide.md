@@ -133,6 +133,8 @@ If you want someone to show you where to eat — particularly in Naha, where the
 
 👉 [Browse Okinawa food tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
+👉 [Book a Naha food tour on GetYourGuide](https://www.getyourguide.com/s/?q=Naha+food+tour&partner_id=FXRZPGO&utm_medium=online_publisher)
+
 A good guide will take you to places you wouldn't find on your own and explain what you're eating in a way that makes the food make sense.
 
 ---

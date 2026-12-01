@@ -63,6 +63,8 @@ The service runs throughout the day and costs around ¥1,400 round trip. You don
 
 If you're already planning a trip to Iriomote for the jungle, the mangroves, or the rivers — Yubu Island is thirty minutes from the ferry terminal and completely worth the detour.
 
+👉 [Book Taketomi and Yaeyama island tours on Klook](https://klook.tpo.li/3ZxhCp25)
+
 ---
 
 ## The Short Version
