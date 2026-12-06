@@ -13,7 +13,7 @@ imageSource: "https://www.youtube.com/@JustOkinawaJP"
 affiliateLinks:
   booking: "https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html"
   viator: "https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249"
-  youtubeVideo: "https://www.youtube.com/@JustOkinawaJP"
+  youtubeVideo: "https://www.youtube.com/watch?v=_eOCshUespo"
 ---
 
 Yonaguni Island is the westernmost point of Japan.
