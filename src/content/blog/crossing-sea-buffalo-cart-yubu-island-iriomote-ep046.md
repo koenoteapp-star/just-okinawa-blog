@@ -6,7 +6,7 @@ heroImage: ../../assets/ep046_hero.jpg
 heroAlt: "Water buffalo carts lined up at the boarding area on Iriomote Island, with mountains in the background, Okinawa"
 destination: yaeyama
 experiences: [culture]
-draft: true
+draft: false
 imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/watch?v=MXetFbGqW_k"
 
