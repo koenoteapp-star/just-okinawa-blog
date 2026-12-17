@@ -46,11 +46,9 @@ The best way to find out when one is happening near you:
 
 There is no central event listing for tourists. That's not an oversight.
 
----
+👉 [Find Ishigaki Island cultural tours on GetYourGuide](https://www.getyourguide.com/s/?q=Ishigaki+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
 
-👉 [Find Ishigaki Island tours on GetYourGuide](https://www.getyourguide.com/s/?q=Ishigaki+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
-
-👉 [Browse Okinawa island tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+👉 [Browse Ishigaki Island tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
 ---
 

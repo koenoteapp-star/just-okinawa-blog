@@ -44,6 +44,8 @@ This kind of place exists up there. A pool, a sauna, and time that belongs to yo
 
 Ibaruma is about 30 minutes north of Ishigaki City by car. A rental car is the easiest way — public buses run infrequently on this route.
 
+👉 [Compare rental car prices at Ishigaki Airport](https://www.discovercars.com/japan/ishigaki/isg?a_aid=justokinawa)
+
 The north of Ishigaki rewards the people who make it that far.
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).

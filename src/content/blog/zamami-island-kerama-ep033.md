@@ -40,6 +40,8 @@ The high-speed ferry from Tomari Port (Naha) takes about 90 minutes to Zamami. S
 
 Zamami has a few guesthouses and minshuku. Day trips are possible from Naha.
 
-Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).
+**Book Zamami accommodation:** [Search Kerama accommodation](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
-Drop a 🌊 in the comments if you want ferry schedules and accommodation details.
+**Kerama Islands experiences:** [Browse Kerama Islands tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
+Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).

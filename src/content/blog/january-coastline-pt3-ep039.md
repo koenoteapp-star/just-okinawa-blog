@@ -40,9 +40,7 @@ But the January version is also real — and almost no one sees it.
 
 The water is cold enough that you won't swim, but clear enough that you'll stand at the edge for a long time anyway. The wind comes in from the north. The island feels like it's been left alone.
 
----
-
-👉 [Find Okinawa experiences on GetYourGuide](https://www.getyourguide.com/s/?q=Okinawa&partner_id=FXRZPGO&utm_medium=online_publisher)
+👉 [Find Okinawa winter experiences on GetYourGuide](https://www.getyourguide.com/s/?q=Okinawa&partner_id=FXRZPGO&utm_medium=online_publisher)
 
 👉 [Browse Okinawa tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 

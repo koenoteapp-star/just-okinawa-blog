@@ -38,6 +38,8 @@ Taketomi is a 10-minute ferry from Ishigaki. The water buffalo tours run from th
 
 Go in the morning before the tour groups arrive.
 
-Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).
+👉 [Book a Taketomi Island water buffalo cart tour on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
 
-Drop a 🐃 in the comments if you want ferry and tour details.
+👉 [Find Taketomi Island tours on GetYourGuide](https://www.getyourguide.com/s/?q=Taketomi+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
+
+Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).

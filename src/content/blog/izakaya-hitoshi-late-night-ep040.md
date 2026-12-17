@@ -40,11 +40,7 @@ The best time is weeknights. Weekends are harder.
 
 The main Makishi location is in central Naha, close to Kokusai-dori (国際通り). There are other branches — check Google Maps for the nearest one.
 
----
-
-👉 [Find Naha restaurants on GetYourGuide](https://www.getyourguide.com/s/?q=Naha+Okinawa&partner_id=FXRZPGO&utm_medium=online_publisher)
-
-👉 [Browse Okinawa experiences on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+👉 [Search Naha accommodation](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
 
 ---
 

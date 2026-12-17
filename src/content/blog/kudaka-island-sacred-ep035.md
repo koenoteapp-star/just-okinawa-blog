@@ -44,6 +44,12 @@ Ferries run several times a day. Check the schedule before you go — services r
 
 From Naha, Azama Port is about 40 minutes by car, or reachable by bus via Itoman.
 
+👉 [Compare rental car prices at Naha Airport](https://www.discovercars.com/japan/Naha/oka?a_aid=justokinawa)
+
+👉 [Browse Okinawa island tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
+👉 [Find Kudaka Island experiences on GetYourGuide](https://www.getyourguide.com/s/?q=Kudaka+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
+
 ---
 
 Kudaka Island is not a destination for sightseeing in the conventional sense.
@@ -52,12 +58,4 @@ It's a place to slow down. To walk a road with no particular destination. To sit
 
 ---
 
-👉 [Browse Okinawa island tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
-
-👉 [Find Kudaka Island experiences on GetYourGuide](https://www.getyourguide.com/s/?q=Kudaka+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
-
----
-
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).
-
-Drop a ⛩️ in the comments if you want ferry times and cycling tips.

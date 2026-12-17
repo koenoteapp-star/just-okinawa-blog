@@ -78,6 +78,8 @@ Ferries depart from **Tomari Port** in Naha.
 
 Ferries run daily, but schedules change by season. Book in advance during July and August — they sell out.
 
+👉 [Book a Kerama Islands day trip on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
 ---
 
 ## Day Trip or Overnight?
@@ -120,6 +122,9 @@ The Kerama Islands are a summer destination. Outside of May to October, some fer
 - **Cash:** Bring enough from Naha. ATM options on the islands are limited.
 - **Sunscreen:** Use reef-safe sunscreen. The coral here is worth protecting.
 - **Accommodation:** Book early for July–August. Some places stop taking bookings weeks in advance.
+
+👉 [Search Kerama accommodation](https://www.anrdoezrs.net/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fregion%2Fjp%2Fokinawa.html)
+
 - **Bicycles:** The main way to get around on Zamami and Aka. Rentals are available near the port.
 
 ---

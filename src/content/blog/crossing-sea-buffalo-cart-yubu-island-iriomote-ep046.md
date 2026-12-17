@@ -42,6 +42,10 @@ Yubu Island is accessible from Iriomote Island (西表島), Okinawa. For current
 
 🗺️ [Full guide → https://justokinawa.com/blog/crossing-sea-buffalo-cart-yubu-island-iriomote-ep046/](https://justokinawa.com/blog/crossing-sea-buffalo-cart-yubu-island-iriomote-ep046/)
 
+👉 [Browse Iriomote Island tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
+👉 [Find Iriomote Island tours on GetYourGuide](https://www.getyourguide.com/s/?q=Iriomote+Island&partner_id=FXRZPGO&utm_medium=online_publisher)
+
 ---
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).

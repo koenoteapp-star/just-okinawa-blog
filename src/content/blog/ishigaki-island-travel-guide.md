@@ -146,6 +146,9 @@ Ishigaki in December and January is quieter than almost anywhere else in Japan a
 - **Currency:** Cash is essential. Many restaurants and smaller shops don't accept cards.
 - **Language:** English is limited outside of hotels and big tourist spots. A translation app helps.
 - **Accommodation:** Books out fast in summer. Reserve early.
+
+👉 [Search Ishigaki accommodation](https://www.jdoqocy.com/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fcity%2Fjp%2Fishigaki.html)
+
 - **Water:** Tap water is safe to drink.
 
 ---

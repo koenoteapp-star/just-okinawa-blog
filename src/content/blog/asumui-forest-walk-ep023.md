@@ -46,6 +46,8 @@ It's been protected for a long time, and it shows. There are no crowds. The trai
 
 Asumui is about 2 hours north of Naha by car. The road thins out as you get close — that's how you know you're on the right track.
 
+👉 [Compare rental car prices at Naha Airport](https://www.discovercars.com/japan/Naha/oka?a_aid=justokinawa)
+
 Entry fee applies. Arrive early if you want the forest to yourself.
 
 Ep.013 showed the ridge. This is what you walk through first.

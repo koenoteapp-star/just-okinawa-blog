@@ -52,6 +52,12 @@ Ishigaki Island is served by direct flights from Tokyo (Haneda), Osaka (Kansai a
 
 Getting around the island requires a rental car. Taxis are limited, and public transport doesn't reach the quieter coastlines. Book early during whale watching season, as rental availability can be tight in peak weeks.
 
+👉 [Compare rental car prices at Ishigaki Airport](https://www.discovercars.com/japan/ishigaki/isg?a_aid=justokinawa)
+
+👉 [Search Ishigaki accommodation](https://www.jdoqocy.com/click-101887982-17293132?url=https%3A%2F%2Fwww.booking.com%2Fcity%2Fjp%2Fishigaki.html)
+
+👉 [Browse Ishigaki whale watching tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
 The island's main port also connects to the smaller Yaeyama islands — [Taketomi](https://justokinawa.com/blog/water-buffalo-taketomi-ep032/), Iriomote, and others — via regular ferry service.
 
 ---

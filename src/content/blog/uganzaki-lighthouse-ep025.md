@@ -40,6 +40,8 @@ Not many people are there when it's happening.
 
 Uganzaki is about 30 minutes west of Ishigaki City by car. There's a small parking area. The walk to the cape is short.
 
+👉 [Compare rental car prices at Ishigaki Airport](https://www.discovercars.com/japan/ishigaki/isg?a_aid=justokinawa)
+
 Go late in the day.
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).

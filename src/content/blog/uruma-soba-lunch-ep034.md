@@ -36,6 +36,8 @@ There's no particular reason to rush here. The soba helps with that.
 
 Uruma City is accessible by car from Naha in about 50 minutes via the expressway. Local buses also run from Naha and Okinawa City.
 
+👉 [Compare rental car prices at Naha Airport](https://www.discovercars.com/japan/Naha/oka?a_aid=justokinawa)
+
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).
 
 Drop a 🍜 in the comments if you want restaurant details.

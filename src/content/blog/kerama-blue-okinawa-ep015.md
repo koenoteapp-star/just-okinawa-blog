@@ -37,6 +37,10 @@ A high-speed ferry from Naha's Tomari Port. About 50 minutes to Zamami Island, d
 
 No large resorts. No crowds by mainland Japan standards. Just the water, the boats, and the island.
 
+👉 [Browse Kerama Islands tours on Viator](https://www.viator.com/ja-JP/Okinawa/d5614-ttd?localeSwitch=1&pid=P00321249)
+
+👉 [Find Kerama Islands tours on GetYourGuide](https://www.getyourguide.com/s/?q=Kerama+Islands&partner_id=FXRZPGO&utm_medium=online_publisher)
+
 ## The Short Version
 
 50 minutes from Naha.

@@ -42,6 +42,8 @@ It's a gallery that happens to serve coffee, or a cafe that happens to sell art.
 
 Yomitan is about 90 minutes from Naha Airport by car. tou is easy to miss — look for the sign at the entrance.
 
+👉 [Compare rental car prices at Naha Airport](https://www.discovercars.com/japan/Naha/oka?a_aid=justokinawa)
+
 Go on a weekday if you can. The space is small and fills up.
 
 Follow along on [YouTube](https://www.youtube.com/@JustOkinawaJP), [TikTok](https://www.tiktok.com/@just_okinawa), and [Instagram](https://www.instagram.com/just_okinawa).
