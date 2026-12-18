@@ -6,7 +6,7 @@ heroImage: ../../assets/ep047_hero.jpg
 heroAlt: "Yonaguni Island diorama inside Yonaguni Airport terminal at night, Japan's westernmost airport"
 destination: yaeyama
 experiences: [nature]
-draft: true
+draft: false
 imageCredit: "Just Okinawa"
 imageSource: "https://www.youtube.com/@JustOkinawaJP"
 
